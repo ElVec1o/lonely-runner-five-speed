@@ -8,8 +8,8 @@ abstract: >-
   and no axiom beyond propext, Classical.choice and Quot.sound. The proof is a computer-assisted case analysis
   (a tree of choices for a reduced basis of the relation lattice, two critical subtori computed by hand, and a
   finite certificate produced by Rust programs and checked by the Lean kernel), following the method of Yi, Gill
-  and Bu for four speeds (arXiv:2610.40694). No first proof is claimed; whether another complete proof exists
-  must be checked against the literature. The archive contains the paper, the 9,496 shipped Lean modules of a
+  and Bu for four speeds (arXiv:2610.40694). No priority is claimed for the statement (Kravitz's five-speed conjecture), the value family (Kravitz) or the method (Yi, Gill and Bu); the contribution is the kernel-checked proof.
+  Whether another complete proof exists must be checked against the literature. The archive contains the paper, the 9,496 shipped Lean modules of a
   17,598-module import closure (the remaining regenerable generated modules are listed with sha256 and restored by a script),
   the Rust generators and a reproduction entry point (a clean rebuild of a fresh clone was run by the author on 21 and 22 November 2026: 17,598 of 17,598 modules, summed module time 40.4 hours, 27 h 39 min wall on one machine; it is not an independent rebuild). The Lean
   modules, the Rust generators and the first draft of the paper were produced by an AI system (Claude, Anthropic);
