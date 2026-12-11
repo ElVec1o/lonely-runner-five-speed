@@ -79,3 +79,12 @@ Versions: Lean 4.30.0 (`leanprover/lean4:v4.30.0`), Mathlib at revision `c5ea003
 ## Citation
 
 See `CITATION.cff`. Please cite the paper title above, Vico Bonfioli, version 1.0.2.
+
+## Citation and licence
+
+CC-BY-4.0, author Vico Bonfioli. Any reuse of this repository or of part of it, including the Lean code and
+adaptations or ports of it, requires attribution in the form given in [`NOTICE.md`](NOTICE.md):
+
+> Vico Bonfioli, *The five-speed lonely runner spectrum below 1/5: a kernel-checked proof*, Zenodo, https://doi.org/10.5281/zenodo.24358071. Source: https://github.com/ElVec1o/lonely-runner-five-speed.
+
+Anyone who uses or reproves a result stated here is asked to cite it in the same form.
